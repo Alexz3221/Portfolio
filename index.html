@@ -3,13 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#242424">
   <meta name="description" content="Alex Zhou’s games, AI experiments, and writing.">
   <title>Alex Zhou</title>
   <style>
-    body { text-align: center; }
+    html { background: #242424; color: #e4e4e4; }
+    body {
+      box-sizing: border-box;
+      position: relative;
+      max-width: 960px;
+      margin: 8px auto;
+      padding-inline: 42px;
+      text-align: center;
+    }
+    body::before, body::after {
+      content: "";
+      position: absolute;
+      inset-block: 0;
+      width: 12px;
+      background: radial-gradient(circle, #a0a0a0 1px, transparent 1.5px) 0 0 / 6px 10px;
+      opacity: .55;
+      pointer-events: none;
+    }
+    body::before { inset-inline-start: 14px; }
+    body::after { inset-inline-end: 14px; }
     a { color: inherit; }
+    hr { border: 0; border-top: 1px solid currentColor; opacity: .4; }
     ul { list-style-position: inside; padding-inline-start: 0; }
+    @media (max-width: 400px) {
+      body { padding-inline: 8px; }
+      body::before, body::after { display: none; }
+    }
   </style>
 </head>
 <body>
