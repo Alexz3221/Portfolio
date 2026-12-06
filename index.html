@@ -10,8 +10,10 @@
   <style>
     html { background: #242424; color: #e4e4e4; }
     body {
+      --page-width: 960px;
+      --dot-inset: calc(14px + max(0px, (100% - var(--page-width)) / 2));
       box-sizing: border-box;
-      max-width: 960px;
+      max-width: var(--page-width);
       margin: 8px auto;
       padding-inline: 42px;
       text-align: center;
@@ -25,8 +27,8 @@
       opacity: .55;
       pointer-events: none;
     }
-    body::before { inset-inline-start: 14px; }
-    body::after { inset-inline-end: 14px; }
+    body::before { inset-inline-start: var(--dot-inset); }
+    body::after { inset-inline-end: var(--dot-inset); }
     a { color: inherit; }
     hr { border: 0; border-top: 1px solid currentColor; opacity: .4; }
     ul { list-style-position: inside; padding-inline-start: 0; }
