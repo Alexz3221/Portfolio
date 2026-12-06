@@ -11,7 +11,6 @@
     html { background: #242424; color: #e4e4e4; }
     body {
       box-sizing: border-box;
-      position: relative;
       max-width: 960px;
       margin: 8px auto;
       padding-inline: 42px;
@@ -19,7 +18,7 @@
     }
     body::before, body::after {
       content: "";
-      position: absolute;
+      position: fixed;
       inset-block: 0;
       width: 12px;
       background: radial-gradient(circle, #a0a0a0 1px, transparent 1.5px) 0 0 / 6px 10px;
