@@ -36,6 +36,27 @@
  .rp-depth .rp-actions button { min-height:40px; }
 }
 .rp-tools select { flex:0 1 auto; width:auto; }
+.rp-renewals { display:grid; grid-template-columns:220px minmax(0,1fr); gap:20px; align-items:center; padding:14px 20px; }
+.rp-renewals label { display:grid; gap:5px; }
+.rp-view .rp-renewals p { margin-top:3px; font-size:15px; line-height:1.35; }
+.rp-renew-item { display:flex; align-items:center; justify-content:space-between; gap:8px; font:500 15px/1.25 var(--body); text-align:left; }
+.rp-renew-item small { display:block; white-space:nowrap; color:var(--rp-sub); }
+.rp-renew-item .btn { min-width:78px; }
+@media(min-width:921px) {
+ .rp-table.rp-market.rp-renew-list .rp-row { grid-template-columns:minmax(160px,2.5fr) .6fr .55fr minmax(116px,1fr) .55fr .8fr minmax(78px,.8fr) 220px; }
+ .rp-renew-item,.rp-renew-head { padding-left:12px; border-left:1px solid var(--rp-border); text-align:left; }
+}
+@media(max-width:920px) {
+ .rp-renewals { padding:12px 14px; gap:12px; }
+ .rp-renew-head { display:none; }
+ .rp-table .rp-row:has(.rp-renew-item) { row-gap:0; }
+ .rp-renew-item { grid-column:1/-1; padding:0 0 9px; }
+ .rp-renew-item span { display:flex; gap:2px 10px; align-items:center; flex-wrap:wrap; }
+ .rp-view .rp-renew-item .btn.rp-small { flex:none; min-height:40px; }
+}
+@media(max-width:640px) {
+ .rp-renewals { grid-template-columns:minmax(0,1fr); gap:8px; }
+}
 .rp-view .rp-team { padding:16px 20px; gap:22px; flex-wrap:wrap; justify-content:space-between; }
 .rp-team .rp-org { flex:1 1 275px; }
 .rp-org { min-width:0; }

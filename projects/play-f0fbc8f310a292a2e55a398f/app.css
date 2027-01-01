@@ -45,6 +45,8 @@ main.live-root{width:100%;padding:15px 10px}
 .club-id>.club-logo{width:66px;height:66px;filter:drop-shadow(0 3px 0 #070e1c)}
 .season-tools{gap:20px}.calendar{display:flex;gap:10px;align-items:center;font-size:16px;font-weight:600;color:#c7d4e7}.calendar b{color:var(--text)}.calendar .ico{color:#90a5c4}
 .board{display:grid;grid-template-columns:minmax(0,2.16fr) minmax(320px,1fr);gap:20px}
+.renewal-note{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin-bottom:14px;padding:9px 15px;line-height:1.4}
+#staff-renew[hidden],#stop-draft[hidden]{display:none}
 .matchup{overflow:hidden;position:relative;display:flex;flex-direction:column}
 .arena{isolation:isolate;position:relative;min-height:326px;flex:1;display:flex;align-items:center;justify-content:center;background:#293760 url(./assets/stadium.png) center center/cover no-repeat;overflow:hidden}
 .arena:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(#0d112b33,transparent 30%,#070e2044 53%,#071127b8 86%,#0d1b32ef)}
