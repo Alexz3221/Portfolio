@@ -63,3 +63,58 @@
  .legacy-mark .between { flex-wrap:wrap }
  #league-archive .tabs button { flex:1 0 39% }
 }
+
+/* Locker room and the mindset section of a player profile */
+.lk-intro,.lk-bio,.lk-entry,.lk-summary,.lk-talks { display:grid; align-items:center; gap:16px }
+.lk-intro,.lk-body { padding:16px 19px }
+.lk-intro { grid-template-columns:minmax(310px,.72fr) 1fr; margin-bottom:18px }
+.lk-intro,.lk-card,.lk-list { overflow-wrap:anywhere; min-width:0 }
+.lk-intro summary,.lk-row>summary { cursor:pointer }
+.lk-intro summary { padding:6px 0 }
+.lk-intro p+p { margin-top:6px }
+.lk-card .panel-head,.lk-list .panel-head { flex-wrap:wrap }
+.lk-list input { max-width:100% }
+.lk-row { border-bottom:1px solid var(--line) }
+.lk-row:last-child { border:0 }
+.lk-row>summary { display:flex; gap:10px; align-items:center; padding-right:18px; list-style:none }
+.lk-row>summary::-webkit-details-marker { display:none }
+.lk-row>summary:after { content:'+'; color:var(--mint); font:26px var(--display) }
+.lk-row[open]>summary:after { content:'−'; color:var(--gold) }
+.lk-row[open]>summary,.lk-row>summary:hover { background:var(--panel2) }
+.lk-summary { flex:1; min-width:0; grid-template-columns:minmax(0,1fr) 120px 160px 106px; padding:14px 18px }
+.lk-summary b { font-size:18px }
+.lk-reason { color:var(--muted); display:block; font-size:14px }
+.lk-trend { text-align:right; font-weight:700 }
+.lk-meter { display:grid; grid-template-columns:1fr auto; align-items:center; gap:4px }
+.lk-meter small,.lk-talks small,.lk-entry small { color:var(--muted) }
+.lk-meter>span { background:#0b172d; border-radius:5px; overflow:hidden; grid-column:1/-1; height:6px }
+.lk-meter i { display:block; height:100%; background:currentColor }
+.lk-meter:not(.mint):not(.red) i { background:#8ab9dc }
+.lk-body { display:grid; gap:12px; border-top:1px solid var(--line) }
+.lk-bio { grid-template-columns:1fr minmax(294px,36%) }
+.lk-entry { grid-template-columns:84px 1fr auto; border-top:1px solid var(--line); padding-top:10px }
+.lk-talks { gap:10px; grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); align-items:stretch }
+.lk-talks .btn { flex-direction:column; align-items:flex-start; justify-content:flex-start; text-align:left; padding:13px; gap:5px }
+.lk-talks .btn:hover { border-color:var(--mint) }
+.lk-talks b { color:var(--mint) }
+.lk-talks small { line-height:1.35; font-weight:500 }
+.lk-links { padding:0 18px 14px }
+.lk-links button { color:var(--mint); min-height:36px }
+@media(max-width:860px){
+ .lk-bio,.lk-intro { grid-template-columns:1fr }
+ .lk-summary { grid-template-columns:1fr 1fr; gap:10px 16px }
+ .lk-summary>span:first-child { grid-column:1 / -1; padding-right:90px }
+ .lk-summary { position:relative }
+ .lk-trend { position:absolute; top:15px; right:10px; font-size:14px }
+ .lk-entry { grid-template-columns:1fr auto; gap:5px }
+ .lk-entry>span { grid-column:1/-1; grid-row:2 }
+ .lk-row>summary { gap:0; padding-right:11px }
+ .lk-body,.lk-summary,.lk-intro { padding:13px }
+}
+@media(max-width:490px){
+ .lk-card .panel-head,.lk-list .panel-head { padding:12px }
+ .lk-list input { width:100% }
+ .lk-meter small { font-size:13px }
+ .lk-body .legacy-metrics { gap:5px }
+ .lk-body .legacy-metrics small { font-size:13px }
+}
