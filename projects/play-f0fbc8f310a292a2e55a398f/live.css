@@ -385,6 +385,9 @@ main.live-root.lv-immersive:has(.lv-wide){
 .lv-pairs>div{display:grid;grid-template-columns:1fr auto 1.15fr;align-items:center;gap:6px;color:var(--mint)}
 .lv-pairs button,.lv-pairs .btn{min-height:31px;text-align:left;justify-content:start;padding:4px 7px;border:1px solid var(--line);border-radius:4px;background:#14233b;box-shadow:none;color:var(--text);font:600 14px var(--body);white-space:normal;overflow-wrap:anywhere}
 .lv-pairs button:hover{border-color:var(--mint)}
+.lv-inspector .lv-shadow,.lv-inspector [data-film-technique]{font-size:14px;line-height:1.4;white-space:pre-line;overflow-wrap:anywhere;margin:0;color:var(--mint)}
+.lv-inspector .lv-shadow{color:var(--gold)}
+.lv-inspector [data-film-technique]:empty{display:none}
 .fr-filter.panel{padding:clamp(12px,2vw,22px)}
 .fr-defense{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin-top:14px;padding:10px 14px;background:var(--bg);color:var(--muted);border:1px solid var(--line);border-radius:6px}
 .fr-defense b{color:var(--text);margin-right:10px}

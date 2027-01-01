@@ -19,6 +19,22 @@
 .rp-actions { gap:8px; }
 .rp-end { justify-content:flex-end; }
 .rp-tools input { flex:1 1 200px; }
+.rp-depth { display:grid; gap:8px; }
+.rp-depth button { background:var(--rp-dark); border:1px solid var(--rp-border); border-radius:5px; color:inherit; padding:6px 9px; font:600 15px var(--body); }
+.rp-depth button:is(:hover,:focus-visible):enabled { border-color:var(--rp-sub); }
+.rp-depth button[aria-pressed=true] { border-color:var(--rp-teal); background:#163b40; }
+.rp-pool { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:5px; }
+.rp-pool button { display:grid; gap:2px; text-align:center; padding:6px 2px; }
+.rp-pool b { padding-left:3px; }
+.rp-pool small { color:var(--rp-sub); font-size:13px; }
+@media(max-width:980px){ .rp-pool { grid-template-columns:repeat(6,minmax(0,1fr)); } }
+@media(max-width:510px){
+ .rp-pool { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .rp-depth .rp-actions { gap:6px; }
+ .rp-depth .rp-actions strong { flex-basis:100%; }
+ .rp-depth .rp-actions :is(span,button) { font-size:14px; }
+ .rp-depth .rp-actions button { min-height:40px; }
+}
 .rp-tools select { flex:0 1 auto; width:auto; }
 .rp-view .rp-team { padding:16px 20px; gap:22px; flex-wrap:wrap; justify-content:space-between; }
 .rp-team .rp-org { flex:1 1 275px; }
@@ -139,6 +155,10 @@
 .rp-cross strong { color:var(--rp-gold); }
 .rp-snap-split { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; font-variant-numeric:tabular-nums; color:var(--rp-sub); background:var(--rp-dark); border-left:3px solid var(--rp-teal); padding:9px 12px; }
 .rp-snap-split b { margin-left:4px; color:var(--rp-teal); }
+.rp-reps h3 { margin:16px 0 5px; font:600 16px var(--body); color:var(--rp-teal); }
+.rp-reps small { display:block; color:var(--rp-sub); line-height:1.45; margin:6px 0; }
+.rp-reps .rp-facts div { flex-wrap:wrap; gap:3px 10px; }
+.rp-reps .rp-facts dd { margin-left:auto; font-variant-numeric:tabular-nums; }
 .rp-coverage { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; font-variant-numeric:tabular-nums; }
 @media(max-width:470px),(min-width:741px) and (max-width:940px) {
  .rp-coverage { grid-template-columns:repeat(2,minmax(0,1fr)); }

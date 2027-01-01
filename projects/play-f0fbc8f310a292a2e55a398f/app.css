@@ -263,3 +263,9 @@ body:has(dialog[open]){overflow:hidden}
 .name-preview{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 14px;background:#0c1729;border:1px dashed #415477;border-radius:8px;font-size:15px;color:#c7d7ec}
 .name-preview span{flex:1 1 190px;line-height:1.48}
 .name-preview button{font-size:14px;padding:7px 11px}
+.lv-active{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:14px}
+.lv-active summary{cursor:pointer;color:var(--gold);font-weight:700}
+.lv-active div{margin-top:8px}
+.lv-active small{display:block;color:var(--muted);font-size:13px}
+.sc-brief{border-top:3px solid var(--mint)}
+.sc-brief .between{flex-wrap:wrap;gap:8px}

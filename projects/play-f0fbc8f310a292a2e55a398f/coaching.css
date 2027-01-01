@@ -89,3 +89,55 @@
  .ex-grade{padding-left:6px}
  .ex-panel small{font-size:14px}
 }
+
+/* Locker-room decisions and the relationship strip on player profiles. */
+.lk-inbox { margin-bottom:18px; overflow-wrap:anywhere }
+.lk-inbox .panel-head { flex-wrap:wrap }
+.lk-dispatch,.lk-people { display:grid; gap:8px; min-width:0 }
+.lk-dispatch { padding:14px 18px }
+.lk-dispatch details { border-top:1px solid var(--line); padding-top:5px; min-width:0 }
+.lk-dispatch summary { color:var(--mint); font-weight:600; padding:9px 0; min-height:40px; cursor:pointer }
+.lk-dispatch details p { margin:4px 0 9px }
+.lk-flags,.lk-friends { display:flex; gap:6px 14px; align-items:center; flex-wrap:wrap }
+.lk-friends .textlink,.lk-social .textlink,.lk-case .textlink { color:var(--mint); font-size:16px }
+.lk-case { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:12px;
+  padding:12px 14px; background:#101b30; border-left:3px solid var(--gold); border-radius:4px }
+.lk-case p { font-size:15px; margin-top:4px }
+.lk-social,.lk-recruit { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 22px; min-width:0 }
+.lk-social { border-top:1px solid var(--line); padding:12px 0 2px }
+.lk-social p { font-size:14px; margin-top:4px }
+.lk-people { gap:6px }
+.lk-recruit { grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; align-items:end; padding:6px 0 }
+.lk-recruit label,.lk-recruit select { min-width:0; width:100%; display:block }
+.lk-recruit select { margin-top:5px }
+@media(max-width:720px){
+ .lk-dispatch { padding:12px }
+ .lk-case,.lk-social,.lk-recruit { grid-template-columns:minmax(0,1fr) }
+ .lk-case .btn,.lk-recruit .btn { justify-self:stretch }
+}
+
+/* Shared ability cards for the roster, editor and staff room. */
+.ab-profile,.ab-editor,.ab-library { min-width:0; overflow-wrap:anywhere }
+.ab-profile { padding:14px 18px; display:grid; gap:10px }
+.ab-head,.ab-card>div { display:flex; align-items:center; justify-content:space-between; gap:5px 14px; flex-wrap:wrap }
+.ab-cards,.ab-filters,.ab-editor,.ab-editor [data-ab-preview] { display:grid; gap:10px; min-width:0 }
+.ab-cards { grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr)) }
+.ab-card { min-width:0; background:#101d33; border-left:3px solid var(--line); border-radius:4px; padding:10px 12px }
+.ab-card b { font-size:17px }
+.ab-card p { font-size:15px; line-height:1.4; margin:4px 0 0 }
+.ab-library { border-top:1px solid var(--line) }
+.ab-library summary { padding:11px 0 4px; cursor:pointer; color:var(--mint); font-weight:600; min-height:36px }
+.ab-filters { grid-template-columns:minmax(140px,1fr) minmax(120px,230px) minmax(120px,175px); margin:8px 0 }
+.ab-filters :is(select,input),.ab-editor :is(label,select) { width:100%; min-width:0; display:block }
+.ab-scroll { max-height:min(48vh,480px); overflow-y:auto; overscroll-behavior:contain; margin-top:9px; padding-right:5px }
+.ab-editor { border-top:1px solid var(--line); padding-top:10px }
+.ab-editor select { margin:4px 0 9px }
+.ab-editor [data-ab-picks][hidden] { display:none }
+.ab-staff { overflow-wrap:anywhere }
+@media(max-width:630px){
+ .ab-profile { padding:12px }
+ .ab-filters { grid-template-columns:1fr 1fr }
+ .ab-filters input { grid-column:1/-1 }
+ .ab-library summary { min-height:42px }
+ .ab-editor .ab-card { padding:10px }
+}
