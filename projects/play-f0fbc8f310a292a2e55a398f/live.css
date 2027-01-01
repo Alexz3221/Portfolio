@@ -125,6 +125,26 @@
 
 /* Recorded movement and film study */
 .lv-field.lv-interactive{cursor:crosshair;touch-action:manipulation}
+.lv-presnap{position:relative;min-width:0;grid-column:1/-1;grid-row:1}
+.lv-tappable{cursor:pointer;touch-action:manipulation}
+.lv-identity:not([hidden]){
+ position:absolute;z-index:1;pointer-events:none;top:8%;right:3%;max-width:68%;
+ display:grid;gap:3px;border-radius:4px;border:1px solid #81f9e7;
+ border-left-width:4px;padding:7px 12px;background:#0b1b31f5;color:#fff;
+ box-shadow:0 3px 0 #09182d70;line-height:1.12;overflow-wrap:anywhere
+}
+.lv-identity.lv-low{top:auto;bottom:9%}
+.lv-identity.lv-near{right:auto;left:3%}
+.lv-identity b{font-size:clamp(16px,1.3vw,24px)}
+.lv-identity span{font:700 clamp(12px,.9vw,17px) var(--body);color:#87ffed}
+.lv-transport .lv-roster{position:relative;display:flex;align-items:center;gap:6px}
+.lv-roster select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:16px}
+.lv-roster:focus-within{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:610px),(min-width:781px) and (max-width:920px),(max-height:540px){
+ .lv-roster span{display:none}
+ .lv-transport .lv-roster.btn{min-width:38px;padding-inline:6px}
+ .lv-identity:not([hidden]){gap:1px;padding:5px 8px}
+}
 .lv-wrap .lv-inspector{display:grid;gap:9px;min-width:0;padding-top:12px;border-top:1px solid var(--line)}
 .lv-inspector .lv-head{gap:5px;align-items:baseline;min-height:21px}
 .lv-inspector .eyebrow{font-size:13px;color:var(--mint);letter-spacing:.04em;overflow-wrap:anywhere}
