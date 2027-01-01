@@ -260,3 +260,6 @@ body:has(dialog[open]){overflow:hidden}
 .prospect-alert{border-color:#b78b3f;background:linear-gradient(105deg,#32291f,#17243b);margin-bottom:18px;gap:16px;flex-wrap:wrap;line-height:1.6}
 .prospect-alert b{font-size:20px}.prospect-alert .muted{font-size:15px}
 #stop-draft[hidden]{display:none}#stop-draft input{width:19px;height:19px;flex:none;accent-color:var(--gold)}
+.name-preview{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 14px;background:#0c1729;border:1px dashed #415477;border-radius:8px;font-size:15px;color:#c7d7ec}
+.name-preview span{flex:1 1 190px;line-height:1.48}
+.name-preview button{font-size:14px;padding:7px 11px}

@@ -1,0 +1,65 @@
+/* History, franchise honors and side-by-side eras */
+#league-archive { min-width:0; }
+#league-archive .tabs { row-gap:8px }
+#league-archive .record-row, #league-archive .textbutton, #league-archive .textlink { overflow-wrap:anywhere }
+#league-archive details>summary { cursor:pointer; font-weight:600; color:var(--mint); padding:10px 0; min-height:42px }
+#league-archive details[open]>summary { color:var(--gold) }
+.legacy-grid { align-items:start }
+.legacy-mark,.legacy-story,.legacy-vote { border-bottom:1px solid var(--line); padding:16px 18px; display:grid; gap:8px; overflow-wrap:anywhere; min-width:0 }
+.legacy-mark:last-child,.legacy-vote:last-child { border:0 }
+.legacy-mark .textlink { justify-self:start }
+.legacy-mark details p,.legacy-vote details p { margin:5px 0 }
+.legacy-play { border-left:3px solid var(--gold); padding:10px 12px; background:#101d33; border-radius:0 6px 6px 0; display:grid; gap:5px }
+.legacy-play small { color:var(--muted) }
+.legacy-voters,.legacy-metrics,.legacy-stories { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px }
+.legacy-voters { grid-template-columns:repeat(2,minmax(0,1fr)); margin-block:12px; font-size:14px }
+.legacy-voters b { float:right }
+.legacy-voters span { display:block;background:var(--line);border-radius:5px;height:5px;overflow:hidden; margin-top:6px;clear:both }
+.legacy-voters i { display:block;background:var(--mint);height:100% }
+.legacy-metrics>div { background:#0e1c31; border-radius:6px; padding:10px; text-align:center }
+.legacy-metrics small,.legacy-grow small { color:var(--muted); display:block }
+.legacy-metrics strong { display:block; font:400 30px/1.1 var(--display) }
+.legacy-metrics>div:first-child strong { color:var(--gold) }
+.legacy-eras { align-items:start }
+.legacy-eras .toolbar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+.legacy-eras .toolbar label:first-child { grid-column:1 / -1 }
+.legacy-eras .toolbar select { max-width:100% }
+.legacy-year,.legacy-member,.legacy-banner,.legacy-badges { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.legacy-year { padding:8px 0; border-top:1px solid var(--line); justify-content:space-between }
+.legacy-year .textlink,.legacy-year .textbutton {min-height:32px}
+.legacy-grow,.legacy-member>button.record-row { flex:1; min-width:0; overflow-wrap:anywhere }
+.legacy-member,.legacy-banner { padding:12px 18px; border-bottom:1px solid var(--line); flex-wrap:nowrap }
+.legacy-member>button.record-row { padding:0; border:0 }
+.legacy-actions { display:flex; flex-wrap:wrap; justify-content:end; gap:6px }
+.legacy-actions button,.legacy-member .btn { padding:9px; min-height:42px }
+.legacy-banner .legacy-shirt { width:56px; height:54px; text-align:center; background:var(--shirt); color:white; text-shadow:1px 2px #111d31,0 0 4px #111d31; font:400 32px/54px var(--display); clip-path:polygon(25% 0,38% 0,44% 8%,56% 8%,62% 0,75% 0,100% 22%,88% 42%,80% 38%,80% 100%,20% 100%,20% 38%,12% 42%,0 22%) }
+.legacy-stories { gap:0 }
+.legacy-story { grid-template-rows:auto auto 1fr auto; border-right:1px solid var(--line) }
+.legacy-story:last-child { border-right:0 }
+.legacy-story .textlink { justify-self:start }
+@media(max-width:960px){
+ .legacy-actions { display:grid }
+ .legacy-mark,.legacy-vote,.legacy-member,.legacy-banner { padding:13px }
+}
+@media(max-width:760px){
+ .legacy-stories { grid-template-columns:minmax(0,1fr) }
+ .legacy-story { border-right:0 }
+ .legacy-grid { display:flex; flex-direction:column; align-items:stretch }
+ .legacy-grid>.stack { display:contents }
+ .legacy-grid>.stack:last-child>.panel:first-child { order:-1 }
+ .legacy-grid>.stack:first-child>.panel:last-child { order:2 }
+ .legacy-actions { display:flex }
+ #league-archive .tabs button { flex:1 0 28%; padding-inline:6px }
+ #league-archive .record-row { padding:11px 12px; gap:7px }
+ #league-archive .legacy-member>button.record-row { padding:0 }
+ .legacy-mark,.legacy-vote { font-size:16px }
+}
+@media(max-width:490px){
+ .legacy-actions { display:grid }
+ .legacy-actions button,.legacy-member .btn { padding:8px }
+ .legacy-metrics>div { padding:8px 4px }
+ .legacy-metrics strong { font-size:26px }
+ .legacy-badges { gap:7px }
+ .legacy-mark .between { flex-wrap:wrap }
+ #league-archive .tabs button { flex:1 0 39% }
+}

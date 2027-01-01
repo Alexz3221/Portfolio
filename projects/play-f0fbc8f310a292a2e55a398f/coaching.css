@@ -1,0 +1,55 @@
+#gameplan [hidden]{display:none}
+#gameplan .form-row,#gameplan .cols,#gameplan .cp-row>div{min-width:0}
+#gameplan .cp-tabs{margin:0;display:flex;gap:6px}
+#gameplan .cp-tabs button{min-height:44px;text-align:center;flex:0 1 116px}
+#gameplan .switch-btn,.cp-rule label{cursor:pointer}
+#gameplan .switch-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+#gameplan .switch-btn input{min-height:0;margin:0;accent-color:var(--gold)}
+.cp-rule,.cp-save,.cp-budget{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cp-rule,.cp-save{padding:13px 18px}
+.cp-rule input{width:19px;height:19px;flex-shrink:0;margin:0}
+.cp-rule .muted{display:block;margin-top:2px}
+.cp-rule [data-base]{display:grid;gap:4px;text-align:right;color:var(--mint)}
+.cp-rule .textlink{color:var(--gold);min-height:30px}
+.cp-staff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cp-staff .panel{display:flex;flex-direction:column}
+.cp-staff .stack{flex:1;grid-template-rows:auto 1fr auto}
+.cp-staff .panel-head h2{font-size:clamp(22px,2.3vw,26px)}
+.cp-budget{justify-content:start;gap:28px}
+.cp-budget .ph{color:var(--mint);font-size:33px;display:block;margin-top:4px;white-space:nowrap}
+.cp-budget .red,.cp-save .red{color:var(--red)}
+.cp-save .primary{flex:none}
+.cp-save{position:sticky;bottom:max(7px,env(safe-area-inset-bottom));z-index:2;box-shadow:0 5px 20px #050c1f80}
+#gameplan select,#gameplan input{scroll-margin-block:14px 92px}
+.cp-card{display:grid;gap:6px;align-content:start;border-radius:5px;padding:14px;background:#101c32;border:1px solid var(--line);color:#c3d2e6;overflow-wrap:anywhere}
+.cp-card strong{color:var(--text);font-size:18px}
+.cp-card .eyebrow{color:var(--gold)}
+.cp-row{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;overflow-wrap:anywhere}
+.cp-row+.cp-row{border-top:1px solid var(--line);padding-top:14px}
+.cp-row>div:last-child{text-align:right}
+.cp-row .muted{font-size:14px;margin-top:3px}
+.cp-track{height:7px;border-radius:2px;background:#304362;overflow:hidden;margin:5px 0}
+.cp-track i{display:block;height:100%;background:var(--mint)}
+@media(max-width:975px){
+ .cp-staff{grid-template-columns:minmax(0,1fr)}
+ .cp-staff .stack{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr}
+ .cp-staff .cp-card{grid-area:1/2/span 2/3}
+ .cp-staff .btn{align-self:end}
+}
+@media(max-width:760px){
+ .cp-rule,.cp-budget{align-items:start;flex-direction:column;gap:10px}
+ .cp-rule [data-base]{text-align:left;margin-left:29px}
+ .cp-rule .textlink{min-height:38px}
+ .cp-save,.cp-rule{padding:12px}
+ .cp-save .primary{min-height:44px}
+ #gameplan .cp-tabs button{flex:1;padding:8px 4px}
+ #gameplan .switch-btn{font-size:15px;padding:8px 10px}
+ #gameplan .actions{gap:7px}
+}
+@media(max-width:560px){
+ .cp-staff .stack{display:flex;flex-direction:column;gap:12px}
+ .cp-staff .btn{align-self:stretch}
+ .cp-save{gap:9px}
+ .cp-save .primary{padding-inline:9px;font-size:15px}
+ .cp-save small{line-height:1.25}
+}
