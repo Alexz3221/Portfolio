@@ -411,3 +411,13 @@ body:has(dialog[open]){overflow:hidden}
 .save-branch .tag{justify-self:start}
 .save-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
 .save-meta strong{color:var(--gold);font:24px var(--display)}
+
+.observer-banner{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 16px;background:#13243d;border:1px solid #365377;border-left:4px solid #ffbd50;border-radius:6px;margin-bottom:18px}
+.observer-banner small{color:#bacbe3;margin-left:8px}
+.observer-banner .actions{margin:0;gap:6px}
+.observer-banner .btn{min-height:38px;padding:6px 12px}
+.stop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(174px,100%),1fr));gap:8px}
+.stop-grid label{display:flex;gap:8px;align-items:center;background:#12243d;border:1px solid #304867;border-radius:6px;padding:10px;cursor:pointer}
+.stop-grid label:has(:checked){border-color:#49e1bb;color:#83f6ce}
+.stop-grid input{width:17px;height:17px;accent-color:#49e1bb}
+@media(max-width:480px){.observer-banner small{display:block;margin:2px 0}.observer-banner .actions{width:100%}.observer-banner .btn{flex:1}}
