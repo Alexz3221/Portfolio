@@ -271,3 +271,143 @@ body:has(dialog[open]){overflow:hidden}
 .lv-active small{display:block;color:var(--muted);font-size:13px}
 .sc-brief{border-top:3px solid var(--mint)}
 .sc-brief .between{flex-wrap:wrap;gap:8px}
+/* Weekly matchup, player cards and coaching play art. */
+.wb-talent.spot-card{min-width:0;display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding:0;text-align:center;border:1px solid #3b5677;border-radius:6px;overflow:hidden;background:#14233c;box-shadow:0 3px 0 #08172c}
+.wb-talent .wb-print{width:100%;display:grid;place-items:end center;position:relative;padding-top:8px;border-bottom:2px solid #547293;background:repeating-linear-gradient(132deg,transparent 0 12px,#96cbff0b 12px 17px),radial-gradient(ellipse at 50% 110%,#49769a 0,#253d61 64%,#1c3152 100%)}
+.wb-talent.spot-card .portrait{width:72px;max-width:56%;height:auto;background:none;filter:drop-shadow(3px 0 #09193555)}
+.wb-corner,.wb-grade{position:absolute;top:7px;line-height:1}
+.wb-corner{left:7px;display:flex;gap:2px;align-items:baseline;font:400 22px/.95 var(--display);color:#e5edfa}
+.wb-corner small{font-size:15px;color:#a2c4e5}
+.wb-grade{right:7px;text-align:center;display:grid;font:400 30px/.84 var(--display);color:var(--gold);text-shadow:1px 2px #101f36}
+.wb-grade small{font:700 9px/1.2 var(--mono);letter-spacing:.7px}
+.wb-talent .spot-info{flex:1;display:grid;width:100%;justify-items:center;gap:4px;padding:9px 6px 11px;grid-template-rows:auto 1fr auto;align-items:center}
+.wb-talent .spot-info strong{max-width:100%;white-space:normal;line-height:1.08;text-wrap:balance}
+.wb-talent .spot-info small{font-size:11px;letter-spacing:.1px}
+.wb-talent .spot-info small.red{color:var(--red)}
+.wb-talent .stars svg{width:14px;height:14px}
+.wb-talent:is(:hover,[aria-pressed="true"]),.wb-ticket:hover,.wb-playbook:hover>span,#gameplan .wb-job:hover{border-color:var(--mint)}
+.wb-talent[aria-pressed="true"]{box-shadow:0 0 0 2px var(--mint)}
+.wb-talent[aria-pressed="true"] .wb-print{border-color:var(--mint)}
+.board .spotlight{gap:12px;padding:16px;align-items:stretch}
+.board .spot{display:flex;flex-direction:column}
+.board .club-strip{margin-top:auto}
+.board .on-deck{display:flex;flex-direction:column}
+.wb-slate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));flex:1;gap:8px;padding:14px}
+.wb-ticket{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;align-items:center;align-content:center;justify-items:start;gap:3px 10px;background:#111f36;border:1px solid #314c70;padding:10px;border-radius:5px}
+.wb-ticket small{font:700 11px var(--mono);color:var(--muted);grid-column:1/-1}
+.wb-ticket strong,.wb-ticket b{line-height:1.2;font-size:15px}
+.wb-ticket b{font-size:14px}
+.wb-ticket .club-logo{grid-column:1;grid-row:2/4;align-self:center}
+.wb-ticket.current{background:linear-gradient(115deg,#3b3331,#202b41);border-color:#c89843}
+.wb-ticket.current small{color:var(--gold)}
+.wb-playbook{display:grid;width:100%;grid-template-columns:1fr 1fr;text-align:center;gap:10px}
+.wb-playbook>span{display:grid;justify-items:center;gap:5px;border:1px solid #395373;background:#0e1e34;padding:8px;border-radius:5px}
+.wb-chalk{width:100%;max-width:130px;display:block;background:#122a3a;border-radius:3px}
+#gameplan .wb-calls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;min-width:0}
+#gameplan .wb-diagrams{grid-template-columns:repeat(4,minmax(0,1fr))}
+#gameplan .wb-calls .switch-btn{position:relative;display:flex;justify-content:center;gap:7px;padding:9px 5px;line-height:1.15;text-align:center;font-size:15px;min-width:0}
+#gameplan .wb-diagrams .switch-btn{flex-direction:column;padding:6px 6px 10px;background:#0e1e34}
+#gameplan .wb-calls .switch-btn:hover{border-color:#7ca7bd}
+#gameplan .wb-calls .switch-btn.active{background:#153d40;color:var(--mint);border-color:var(--mint)}
+#gameplan .wb-calls .switch-btn:has(:focus-visible){outline:3px solid #7dd5ff;outline-offset:3px}
+#gameplan .wb-calls input{accent-color:var(--mint)}
+#gameplan .wb-diagrams input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+#gameplan .wb-diagrams .switch-btn.active span:before{content:'✓ ';font-size:13px}
+#gameplan .wb-job{display:flex;align-items:stretch;min-width:0;background:#102038;border-radius:6px;border:1px solid #405b80;overflow:hidden}
+#gameplan .wb-job:focus-within{outline:3px solid #7dd5ff;outline-offset:2px}
+#gameplan .wb-job button{flex:1;min-width:0;display:flex;gap:12px;align-items:center;padding:9px 12px}
+#gameplan .wb-job button>span{min-width:0;display:grid;gap:3px;overflow-wrap:anywhere;line-height:1.18}
+#gameplan .wb-job .wb-empty{background:#213859;color:#a3bbd9;border-radius:4px;flex:0 0 50px;height:50px;place-items:center}
+#gameplan .wb-job .gold{margin-left:auto;font:400 30px var(--display)}
+#gameplan .wb-quick{border-left:1px solid #354d6d;display:grid;place-items:center;position:relative;flex:0 0 44px;color:var(--muted);background:#1c314e}
+#gameplan .wb-quick select{position:absolute;inset:0;opacity:0;height:100%;padding:0;width:100%}
+#gameplan .wb-usage{align-items:center;gap:9px}
+#gameplan .wb-usage>div:last-child{min-width:32%;margin-left:auto}
+.wb-board{width:min(800px,calc(100% - 26px));overflow:auto}
+.wb-board[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);max-height:min(820px,90dvh)}
+.wb-board .modal-head h2{line-height:1}
+.wb-board .tool{flex:none}
+.wb-filters{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px 18px 0}
+.wb-filters .row input{flex:1;min-width:0;width:1px}
+.wb-positions{display:flex;gap:6px;flex-wrap:wrap}
+.wb-positions button{background:#223b5d;color:#b7c9de;min-height:38px;min-width:43px;flex:1;padding:6px 8px;text-align:center;border-radius:4px;font-weight:700}
+.wb-positions [aria-pressed="true"]{background:var(--mint);color:#13283e}
+.wb-choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:max-content;overflow:auto;align-content:start;gap:12px;padding:16px 18px 20px;overscroll-behavior:contain}
+.wb-choices>p{grid-column:1/-1;text-align:center;color:var(--muted);padding:25px}
+.wb-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.wb-shortcuts .wb-talent.spot-card .portrait{width:54px;max-width:48%}
+.wb-shortcuts .wb-grade,.wb-choices .wb-grade{font-size:25px}
+.wb-shortcuts .wb-corner,.wb-choices .wb-corner{font-size:19px}
+.wb-shortcuts .spot-info,.wb-choices .spot-info{grid-template-rows:1fr auto auto}
+.wb-shortcuts .spot-info strong,.wb-choices .spot-info strong{order:-1}
+.wb-shortcuts .spot-info strong{font-size:15px}
+.wb-shortcuts .spot-info .stars{display:none}
+.wb-shortcuts .spot-info small{font-size:10px}
+@media(min-width:1081px){
+ .wb-ticket{padding:12px 14px;gap:4px 10px}
+ .wb-ticket .club-logo{width:46px;height:46px}
+ .wb-ticket strong{font-size:18px}
+ .wb-ticket small{font-size:12px}
+}
+@media(min-width:761px) and (max-width:975px),(max-width:460px){
+ .wb-shortcuts{gap:6px}
+ .wb-shortcuts .wb-talent .wb-print{padding-top:24px}
+ .wb-shortcuts .wb-corner{font-size:16px;top:5px;left:4px}
+ .wb-shortcuts .wb-grade{font-size:19px;top:5px;right:4px}
+ .wb-shortcuts .wb-grade small{display:none}
+ .wb-shortcuts .spot-info{padding:6px 3px}
+ .wb-shortcuts .spot-info strong{font-size:14px}
+}
+@media(min-width:481px) and (max-width:555px),(max-width:370px){
+ .wb-choices .wb-print{padding-top:18px}
+ .wb-choices .wb-grade{font-size:20px}
+}
+
+@media(max-width:1080px){
+ #gameplan .wb-calls{gap:6px}
+ #gameplan .wb-calls .switch-btn{font-size:14px;gap:4px}
+ .wb-ticket{display:flex;flex-direction:column;justify-content:center;gap:4px}
+ .wb-slate{padding:10px}
+ .board .spotlight{gap:8px;padding:12px}
+}
+@media(min-width:761px) and (max-width:920px),(max-width:480px){
+ #gameplan .wb-diagrams{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #gameplan .wb-calls:not(.wb-diagrams) .switch-btn{flex-direction:column}
+ .board .spotlight{gap:6px;padding:9px}
+ .board .wb-talent .stars svg{width:11px;height:11px}
+ .board .wb-talent .spot-info small{font-size:10px}
+ .board .wb-talent .wb-print{padding-top:24px}
+ .board .wb-corner{top:6px;left:4px;font-size:17px}
+ .board .wb-grade{font-size:20px;top:6px;right:5px}
+ .board .wb-grade small{display:none}
+}
+@media(max-width:760px){
+ .wb-choices{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .wb-slate{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .wb-ticket{padding:7px 2px;gap:6px}
+ .wb-ticket b,.wb-ticket strong{font-size:13px}
+}
+@media(max-width:610px){
+ .wb-choices{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:12px}
+ .wb-filters{padding:12px 12px 0}
+ .wb-positions button{font-size:14px}
+}
+@media(max-width:480px){
+ .wb-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wb-board .modal-head h2{font-size:24px}
+ .wb-calls .wb-chalk{max-width:100px}
+ #gameplan .wb-job button{gap:8px;padding:7px}
+ #gameplan .wb-job .wb-empty{flex-basis:40px;height:40px}
+ #gameplan .wb-job .portrait{width:40px;height:auto}
+ #gameplan .wb-usage .portrait{display:none}
+}
+@media(max-height:510px){
+ .wb-board[open]{display:block}
+}
+
+.save-shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));gap:10px}
+.save-branch{display:grid;align-content:space-between;gap:12px;min-width:0;padding:14px;border:1px solid var(--line);border-radius:7px;background:#101d31;overflow-wrap:anywhere}
+.save-branch.is-current{border-color:var(--mint);background:linear-gradient(115deg,#163438,#14273b)}
+.save-branch .tag{justify-self:start}
+.save-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
+.save-meta strong{color:var(--gold);font:24px var(--display)}
