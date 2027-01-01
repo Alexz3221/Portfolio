@@ -257,3 +257,6 @@ body:has(dialog[open]){overflow:hidden}
  .pro-table td:first-child,.pro-table th:first-child{padding-left:9px}
  .pro-table td:last-child,.pro-table th:last-child{padding-right:9px;white-space:nowrap}
 }
+.prospect-alert{border-color:#b78b3f;background:linear-gradient(105deg,#32291f,#17243b);margin-bottom:18px;gap:16px;flex-wrap:wrap;line-height:1.6}
+.prospect-alert b{font-size:20px}.prospect-alert .muted{font-size:15px}
+#stop-draft[hidden]{display:none}#stop-draft input{width:19px;height:19px;flex:none;accent-color:var(--gold)}
