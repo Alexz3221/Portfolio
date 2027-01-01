@@ -56,6 +56,9 @@
 
 /* Personnel and the league market */
 .ex-view,.ex-panel,.ex-panel label,.ex-traits>*,.ex-club>*{min-width:0;overflow-wrap:anywhere}
+.ex-view{grid-template-columns:minmax(0,1fr)}
+.ex-team{min-width:0;max-width:100%;white-space:nowrap}
+.ex-team select{flex:auto}
 .ex-columns,.ex-traits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 .ex-panel{display:grid;gap:12px;padding:clamp(14px,2.2vw,26px);line-height:1.35}
 .ex-panel h2,.ex-panel p,.ex-view p{margin:0}
@@ -82,7 +85,7 @@
  .ex-club{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
 }
 @media(max-width:520px){
- .ex-view>.actions{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px}
+ .ex-view>.actions{display:grid;grid-template-columns:auto 1fr 1fr;align-items:stretch;gap:6px}
  .ex-view>.actions .btn{padding-inline:6px;font-size:15px}
  .ex-panel{gap:9px}
  .ex-traits{gap:10px}
