@@ -104,7 +104,7 @@
 .rp-photo>* { max-width:100%; height:auto; }
 .rp-identity { flex:1; min-width:0; }
 .rp-identity h1 { font:normal clamp(24px,2.6vw,36px)/1.2 var(--display); margin:8px 0; }
-.rp-identity>div:last-child { font:16px var(--mono); color:var(--rp-sub); }
+.rp-identity>div:nth-of-type(2) { font:16px var(--mono); color:var(--rp-sub); }
 .rp-grades { display:grid; grid-template-columns:1fr 1fr; text-align:center; gap:10px 20px; }
 .rp-grades .rp-metric b { font-size:30px; }
 .rp-grades>div:last-child { grid-column:1/-1; color:var(--rp-gold); }
@@ -144,10 +144,6 @@
 .rp-skills b { font:18px var(--mono); text-align:right; }
 .rp-track { height:9px; background:#0b1527; }
 .rp-track span { display:block; height:100%; background:repeating-linear-gradient(to right,transparent 0 calc(10% - 2px),#16243d calc(10% - 2px) 10%),var(--rp-teal); }
-.rp-timeline { margin:0; padding:0; list-style:none; }
-.rp-timeline li { position:relative; border-left:1px solid #486181; padding:0 0 16px 17px; margin-left:4px; font-size:15px; line-height:1.5; overflow-wrap:anywhere; }
-.rp-timeline li:last-child { border-left-color:transparent; padding-bottom:0; }
-.rp-timeline li::before { content:''; position:absolute; width:7px; height:7px; left:-4px; top:7px; background:var(--rp-gold); }
 .rp-scroll { overflow:auto; overscroll-behavior-inline:contain; max-width:100%; }
 .rp-scroll table { width:100%; font:15px var(--mono); white-space:nowrap; text-align:right; border-collapse:collapse; }
 .rp-scroll table :is(th,td) { text-align:right; padding:10px; border-bottom:1px solid var(--rp-border); }
@@ -216,7 +212,7 @@
  .rp-view .rp-hero { gap:14px; padding:16px; }
  .rp-photo { width:84px; }
  .rp-identity h1 { font-size:22px; }
- .rp-identity>div:last-child { font-size:14px; }
+ .rp-identity>div:nth-of-type(2) { font-size:14px; }
  .rp-grades { gap:8px 10px; }
  .rp-grades .rp-metric b { font-size:24px; }
  .rp-table .rp-row { grid-template-columns:minmax(134px,1fr) 52px 40px 70px; padding-inline:12px; }
@@ -630,4 +626,97 @@
  .rp-view[data-rp=roster]>.rp-tools select{padding:4px;background-position:right 2px center;background-size:8px auto}
  .rp-view[data-rp=roster]>.rp-tools input{font-size:14px;padding:4px}
  .rp-trend{padding-inline:7px}
+}
+
+/* Awards stay visible above tabs, even if the player has decades of history. */
+.rp-accolades,.rp-accolades span,.rp-win-years,.rp-medal>div:first-child{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rp-accolades{margin-top:9px;color:var(--gold);font-size:14px;font-weight:700;text-align:left}
+.rp-accolades span{padding:4px 9px 4px 6px;border:1px solid #85683c;background:#342e29;border-radius:4px;gap:6px}
+.rp-accolades small{font-size:14px;color:var(--muted)}
+.rp-accolades:hover span,.rp-win-years button:hover{border-color:var(--gold)}
+.rp-trophies{display:grid;gap:14px}
+.rp-trophies h2{font:30px/1 var(--display);margin:0}
+.rp-trophies .rp-title{justify-content:space-between}
+.rp-shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,298px),1fr));gap:12px}
+.rp-medal{display:grid;align-content:start;grid-template-rows:minmax(52px,auto) auto;gap:14px;padding:18px;border:1px solid #455975;border-bottom:4px solid #425475;border-radius:7px;background:linear-gradient(125deg,#223753,var(--panel))}
+.rp-medal.rp-mvp{border-color:#b08a44;background:linear-gradient(125deg,#443832,#192841 70%)}
+.rp-medal>div:first-child{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:13px}
+.rp-medal svg{filter:drop-shadow(0 4px #0d162e)}
+.rp-medal h3{font:24px/1.04 var(--display);overflow-wrap:anywhere;margin:0}
+.rp-medal b{font:38px/1 var(--display);color:var(--gold)}
+.rp-win-years{align-self:end;padding-top:12px;border-top:1px solid #8299b644}
+.rp-win-years>*{padding:9px 11px;font:14px var(--mono);border-radius:4px;min-height:38px;display:flex;align-items:center}
+.rp-win-years button{color:var(--mint);border:1px solid #426382;background:#14233a}
+.rp-win-years span{background:#102038}
+@media(max-width:540px){
+ .rp-hero:has(.rp-accolades){align-items:start}
+ .rp-accolades{gap:5px;font-size:13px}
+ .rp-accolades small{font-size:13px}
+ .rp-medal{padding:13px}
+ .rp-medal>div:first-child{gap:9px}
+ .rp-medal h3{font-size:22px}
+ .rp-win-years>*{min-height:42px}
+}
+
+.rp-profile-nav,.rp-film-link,.rp-banner strong,.rp-banner>span span,.rp-events summary,.rp-events details>div{display:flex;align-items:center;gap:8px}
+.rp-profile-nav{border-bottom:2px solid var(--rp-border)}
+.rp-profile-nav .rp-tabs{border:0;flex:1}
+.rp-film-link{padding:6px 9px;color:#b5d8fa;font-weight:600;min-height:44px;justify-content:center}
+.rp-film-link:hover{color:var(--gold)}
+.rp-bio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:7px;margin:0}
+.rp-bio>div{border-left:3px solid #355277;background:#101d32;border-radius:3px;padding:10px 12px;overflow-wrap:anywhere}
+.rp-bio dt{font:12px/1.4 var(--mono);color:var(--rp-sub);text-transform:uppercase}
+.rp-bio dd{margin:4px 0 0;font-weight:700;line-height:1.25}
+.rp-banners{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}
+.rp-banner{display:grid;grid-template-columns:78px 1fr;background:#182842;border:1px solid #405879;border-radius:6px;overflow:hidden;padding:0;text-align:left}
+.rp-banner strong{flex-direction:column;justify-content:center;font:29px/1 var(--display);padding:10px 0;background:#233958;gap:4px;border-right:1px solid #405879}
+.rp-ring-year,.rp-ring-year strong{border-color:#87683d}
+.rp-ring-year strong{background:linear-gradient(135deg,#503e2c,#2d2d38);color:var(--gold)}
+.rp-banner small{color:var(--rp-teal);font:600 13px var(--body)}
+.rp-banner>span{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,115px),1fr));align-content:center;padding:10px 12px;gap:8px}
+.rp-banner>span span{font:600 15px/1.15 var(--body);gap:5px;overflow-wrap:anywhere}
+.rp-banner svg,.rp-accolades svg{flex:none}
+button.rp-banner:hover{border-color:var(--mint);background:#223756}
+.rp-events,.rp-ballots{display:grid;gap:9px}
+.rp-events summary,.rp-earlier summary{cursor:pointer;padding:10px 12px;list-style:none;min-height:44px;background:var(--panel2);border-radius:5px}
+.rp-events summary::-webkit-details-marker,.rp-earlier summary::-webkit-details-marker{display:none}
+.rp-events summary{font:26px/1 var(--display)}
+.rp-events summary small{font:14px var(--body);color:var(--muted)}
+.rp-events summary:after,.rp-earlier summary:after{margin-left:auto;content:'+';font:26px/1 var(--display);color:var(--mint)}
+.rp-events details[open]>summary:after,.rp-earlier[open] summary:after{content:'−'}
+.rp-earlier summary{display:flex;align-items:center;margin-bottom:6px;font-weight:700}
+.rp-events details>div{align-items:baseline;padding:11px 5px;line-height:1.35;overflow-wrap:anywhere;border-bottom:1px solid var(--rp-border)}
+.rp-events details>div:last-child{border:0}
+.rp-events details>div small{font:12px var(--mono);color:var(--mint);min-width:38px;flex:none}
+.rp-ballots>div{display:grid;align-items:center;gap:10px;grid-template-columns:auto 1fr 48px;text-align:right}
+.rp-ballots span{display:grid;grid-template-columns:repeat(20,1fr);gap:2px}
+.rp-ballots i{background:#324765;height:16px}
+.rp-ballots .yes{background:#7bbbe8}
+.rp-ballots .rp-gold .yes{background:var(--gold)}
+.rp-ballots i:nth-child(15){box-shadow:inset 0 -3px white}
+@media(max-width:700px){
+ .rp-profile-nav{gap:2px}
+ .rp-film-link{padding:0;width:39px}
+ .rp-film-link span{display:none}
+ .rp-profile-nav .rp-tabs{justify-content:space-between;gap:0}
+ .rp-accolades{gap:5px}
+ .rp-accolades span{padding:4px 6px;gap:4px}
+}
+@media(max-width:540px){
+ .rp-view .rp-hero:has(.rp-accolades){grid-template-rows:auto auto auto;align-items:center;gap:8px 12px}
+ .rp-hero:has(.rp-accolades) .rp-identity{display:contents}
+ .rp-hero:has(.rp-accolades) .rp-photo{grid-row:1/4}
+ .rp-hero:has(.rp-accolades) .rp-identity h1{margin:0}
+ .rp-accolades{grid-column:1/-1;margin:2px 0;min-height:40px}
+ .rp-banner{grid-template-columns:66px 1fr}
+ .rp-banner>span{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px;gap:6px}
+ .rp-banner>span span{font-size:14px}
+ .rp-bio{grid-template-columns:1fr 1fr}
+ .rp-bio>div{padding:8px}
+}
+@media(max-width:355px){
+ .rp-banner>span{padding:9px 7px}
+ .rp-banner>span span{font-size:13px;gap:3px}
+ .rp-banner svg{width:17px}
+ .rp-profile-nav .rp-tabs button{padding-inline:2px}
 }
