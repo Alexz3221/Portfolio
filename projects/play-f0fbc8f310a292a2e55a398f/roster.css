@@ -357,3 +357,60 @@
  .rp-gift-row { font-size:12px; gap:5px 8px; }
  .rp-gift-row strong { font-size:14px; margin-left:-3px; }
 }
+
+/* The same league directory opens from a roster or an individual profile. */
+.ab-library.ab-directory { padding:0 18px; }
+.ab-library.ab-directory[open] { padding-bottom:16px; }
+.ab-library.ab-directory summary { padding:12px 0; }
+.ab-library>summary small { color:var(--muted); margin-left:8px; font-weight:500; }
+.ab-library .ab-filters { grid-template-columns:minmax(225px,2fr) minmax(130px,1.15fr) 1fr 1fr 1fr; }
+.ab-library .ab-filters :is(select,input) { padding:8px; }
+.ab-library .ab-summary,.ab-choice,.ab-pages,.ab-focus li>* { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.ab-summary button,.ab-pages button { min-height:38px; color:#bbe1fe; font-size:15px; font-weight:600; }
+.ab-summary button:hover:enabled,.ab-pages button:hover:enabled,.ab-focus button[data-player]:hover b { text-decoration:underline; }
+.ab-browser { display:grid; grid-template-columns:minmax(245px,.85fr) minmax(0,1.55fr); gap:4px 14px; }
+.ab-browser>p { grid-column:1/-1; padding:20px 10px; text-align:center; }
+.ab-browser>.ab-pages,.ab-choice { grid-column:1; align-self:start; }
+.ab-choice { min-width:0; border:1px solid transparent; border-radius:5px; padding:6px 11px; line-height:1.25; text-align:left; }
+.ab-choice:hover { background:#203554; }
+.ab-choice[aria-pressed=true] { background:#233a59; border-color:#86bce7; }
+.ab-choice small,.ab-focus li span small { color:var(--muted); display:block; }
+.ab-number { font:14px var(--mono); color:#d3e7fa; }
+.ab-focus { min-width:0; grid-column:2; grid-row:1/10; align-self:start; border:1px solid var(--line); border-radius:6px; overflow:hidden; background:#101d33; }
+.ab-focus .ab-card { border-radius:0; border-left:none; border-bottom:1px solid var(--line); background:#1e3150; padding:15px 16px; }
+.ab-focus .ab-card b { font:400 28px/1.1 var(--display); }
+.ab-focus .ab-card p { font-size:16px; margin-top:6px; }
+.ab-library .ab-focus summary { padding:10px 16px; color:var(--text); font-size:17px; }
+.ab-focus summary span { float:right; font:14px/1.7 var(--mono); color:var(--muted); }
+.ab-focus ul { margin:0; padding:0 16px; list-style:none; }
+.ab-focus li>* { width:100%; padding:8px 0; border-top:1px solid #263852; line-height:1.3; }
+.ab-focus li>*>small { text-align:right; max-width:42%; }
+.ab-focus li button b { color:#bcdeff; }
+.ab-focus details p { padding:4px 16px 17px; }
+.ab-pages { font:14px var(--mono); color:var(--muted); }
+.ab-pages button { font-family:var(--body); padding:0 10px; min-width:70px; text-align:center; }
+.ab-focus .ab-pages { border-top:1px solid var(--line); }
+.ab-card.ab-drawback { border-left-color:var(--red); background:#341f30; }
+@media (max-width:935px) {
+ .ab-library .ab-filters { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .ab-library .ab-filters input { grid-column:1/-1; }
+}
+@media (max-width:695px) {
+ .ab-library.ab-directory { padding:0 12px; }
+ .ab-library .ab-filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+ .ab-library .ab-summary { margin-bottom:6px; line-height:1.2; }
+ .ab-summary button { flex-shrink:0; min-height:42px; }
+ .ab-browser { display:flex; flex-direction:column; }
+ .ab-browser>.ab-pages,.ab-choice,.ab-focus { width:100%; }
+ .ab-focus { margin-bottom:5px; }
+ .ab-focus .ab-card { padding:10px 12px; }
+ .ab-focus .ab-card>div { display:none; }
+ .ab-focus .ab-card p { margin:0; }
+ .ab-library .ab-focus summary { padding:10px 12px; }
+ .ab-focus ul { padding:0 12px; }
+ .ab-pages button { min-height:44px; }
+ .ab-choice { scroll-margin-top:75px; }
+}
+@media (max-width:420px) {
+ .ab-library>summary small { display:none; }
+}
