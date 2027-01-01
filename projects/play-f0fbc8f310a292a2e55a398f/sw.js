@@ -1,7 +1,7 @@
 // One cache per version. Never touch the rest of the portfolio's caches.
 const root=self.registration.scope
 const prefix='retro-sim:'+root+':'
-const cacheName=prefix+'416a13b510f564039c'
+const cacheName=prefix+'c2543acb8470f581d5'
 const files=["./","./league.bin","./index.html","./unlock.js","./game.js","./app.css","./roster.css","./live.css","./coaching.css","./legacy.css","./app.webmanifest","./assets/icon.svg","./assets/icon-192.png","./assets/icon-512.png","./assets/stadium.png","./assets/barlow-Barlow-Bold.ttf","./assets/barlow-Barlow-Medium.ttf","./assets/barlow-Barlow-SemiBold.ttf","./assets/jersey10-Jersey10-Regular.ttf","./assets/barlow-OFL.txt","./assets/jersey10-OFL.txt"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
