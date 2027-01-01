@@ -38,7 +38,7 @@ small{font-size:14px}.muted{color:var(--muted)}.gold{color:var(--gold)}.mint{col
 .nav-tools{gap:12px}.tool{border-radius:5px;color:#c2d2e9;display:grid;place-items:center;width:36px;height:38px}.tool:hover,.tool.active{background:#223757;color:#fff}
 .divider{height:24px;width:1px;background:var(--line)}.tool.save{position:relative}.save:before{content:'';position:absolute;top:4px;right:3px;width:7px;height:7px;background:var(--mint);border:2px solid #0f1a30;border-radius:50%}
 main{padding:26px 0 max(40px,env(safe-area-inset-bottom))}
-main.live-root{width:min(100%,1320px);padding:15px 10px}
+main.live-root{width:100%;padding:15px 10px}
 .club-title{font:400 clamp(36px,4vw,49px)/.96 var(--display);text-shadow:0 3px #081025}.club-title .ico{color:#a3b3c9}.club-id{gap:15px}
 .club-copy{min-width:0;overflow-wrap:anywhere;display:grid;gap:3px}.team-meta{display:flex;align-items:center;gap:11px;color:var(--muted);font-weight:600;font-size:15px}
 .team-meta b{color:#f2f4f9}.team-meta .pip{width:4px;height:4px;border-radius:50%;background:#637694}

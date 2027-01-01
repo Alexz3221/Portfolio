@@ -96,7 +96,7 @@
 .rp-facts dd,.rp-preview b { color:#f4f4eb; margin:0; text-align:right; font-weight:600; overflow-wrap:anywhere; }
 .rp-note { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.5; }
 .rp-skills { display:grid; gap:15px; }
-.rp-skills>div { display:grid; grid-template-columns:90px 1fr 25px; align-items:center; gap:14px; }
+.rp-skills>div { display:grid; grid-template-columns:90px minmax(0,1fr) max-content; align-items:center; gap:14px; }
 .rp-skills b { font:18px var(--mono); text-align:right; }
 .rp-track { height:9px; background:#0b1527; }
 .rp-track span { display:block; height:100%; background:repeating-linear-gradient(to right,transparent 0 calc(10% - 2px),#16243d calc(10% - 2px) 10%),var(--rp-teal); }
@@ -148,7 +148,7 @@
  .rp-stars { display:none; }
  .rp-table .rp-row { grid-template-columns:minmax(142px,2.4fr) .65fr .5fr .55fr .55fr .8fr; gap:9px; padding-inline:14px; }
  .rp-table.rp-market .rp-row { grid-template-columns:minmax(136px,2.3fr) .5fr .5fr .55fr .55fr .8fr 68px; }
- .rp-skills>div { grid-template-columns:80px 1fr 24px; gap:9px; }
+ .rp-skills>div { grid-template-columns:80px minmax(0,1fr) max-content; gap:9px; }
 }
 @media (max-width:740px) {
  .rp-view,.rp-stack,.rp-split { gap:12px; }
@@ -316,13 +316,9 @@
  .rp-scout-fit { font-size:14px; }
  .rp-scout-fit small { font-size:11px; }
 }
-.rp-skills.rp-scaled>div { grid-template-columns:90px 1fr 34px; }
 .rp-signature .rp-track span { background:repeating-linear-gradient(to right,transparent 0 calc(10% - 2px),#16243d calc(10% - 2px) 10%),linear-gradient(90deg,#9769ed,#e2bfff); }
 .rp-track { position:relative; }
-.rp-track i { position:absolute; width:2px; height:15px; top:-3px; left:83.9%; background:#f1f2fe; }
-@media (max-width:920px) {
- .rp-skills.rp-scaled>div { grid-template-columns:80px 1fr 34px; }
-}
+.rp-track i { position:absolute; width:2px; height:15px; top:-3px; background:#f1f2fe; }
 @media (max-width:680px) {
  .rp-gift { grid-template-columns:minmax(0,1fr); gap:9px; padding:12px 14px; }
  .rp-gift-title,.rp-gift p { grid-area:auto; }

@@ -1,8 +1,8 @@
-.lv-wrap{max-width:1160px;margin:0 auto;padding-bottom:24px}
+.lv-wrap{margin:0 auto;padding-bottom:24px}
 .lv-bar,.lv-bar>div,.lv-tools,.lv-head,.lv-bunch,.lv-snap,.lv-team,.lv-scores,.lv-result>div{display:flex;align-items:center;gap:8px}
 .lv-bar{justify-content:space-between;gap:10px;margin-bottom:14px}
 .lv-bar>div{flex-wrap:wrap}.lv-bar .eyebrow{margin-left:5px}
-.lv-layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(348px,1fr);gap:16px;align-items:start}
+.lv-layout{display:grid;grid-template-columns:minmax(0,1fr) var(--call-width,354px);gap:16px;align-items:start}
 .lv-left,.lv-screen,.lv-side{min-width:0}.lv-screen.panel{padding:0;overflow:hidden}
 .lv-scores{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;padding:13px 19px;background:#13213b}
 .lv-team{position:relative;gap:10px;min-width:0}.lv-home{flex-direction:row-reverse}
@@ -164,6 +164,64 @@
   .lv-left:has(.lv-interactive){position:sticky;top:0;z-index:2;background:var(--bg);padding-bottom:5px}
   .lv-screen:has(.lv-interactive) .lv-caption{padding-block:7px}
   .lv-screen:has(.lv-interactive) .lv-caption p{display:none}
+}
+
+/* Live coaching reserves one column for the call sheet. Let the field take
+   the remaining width up to the space available above the playback bar. */
+.lv-side>.lv-tools{margin:0;padding-top:10px;border-top:1px solid var(--line)}
+@media(min-width:781px){
+ body:has(.live-root .lv-coach){
+   --call-width:clamp(354px,21vw,500px);
+   --field-room:max(355px,calc(100vh - 315px));
+   --field-room:max(355px,calc(100dvh - 315px));
+   --live-pad:clamp(12px,1.5vw,40px);
+   --live-width:calc(var(--field-room)*600/296 + var(--call-width) + 18px)
+ }
+ body:has(.live-root .lv-coach) .nav-shell{
+   width:min(calc(100% - 2*var(--live-pad)),var(--live-width))
+ }
+ main.live-root:has(.lv-coach){padding:12px var(--live-pad)}
+ .lv-coach{max-width:var(--live-width)}
+ .lv-coach .lv-bar{margin-bottom:10px}
+ .lv-coach .lv-scores{padding-block:8px}
+ .lv-coach .lv-transport{padding-block:7px}
+ .lv-coach .lv-caption{min-height:0;padding:10px 15px}
+ .lv-coach .lv-caption p{margin-top:3px}
+}
+@media(min-width:1100px){
+ .lv-coach .lv-expand span{display:inline}
+}
+@media(min-width:1600px) and (min-height:900px){
+ .lv-coach .lv-side.panel{padding:clamp(18px,1vw,26px);gap:16px}
+ .lv-coach .lv-play{min-height:clamp(56px,5.2vh,76px);font-size:clamp(15px,.8vw,19px)}
+ .lv-coach .lv-special .lv-play{min-height:46px;font-size:16px}
+ .lv-coach .lv-head h2{font-size:40px}
+ .lv-coach .lv-advice,.lv-coach .lv-check,.lv-coach .lv-caption p{font-size:17px}
+ .lv-coach .lv-snap>.primary{font-size:20px;min-height:54px}
+ .lv-coach .lv-caption b{font-size:20px}
+}
+@media(min-width:781px) and (max-height:815px){
+ body:has(.live-root .lv-coach){--field-room:max(330px,calc(100dvh - 268px))}
+ body:has(.live-root .lv-coach) .nav-shell{min-height:54px}
+ main.live-root:has(.lv-coach){padding-block:7px}
+ .lv-coach .lv-bar{margin-bottom:6px}
+ .lv-coach .lv-side.panel{padding:12px;gap:9px}
+ .lv-coach .lv-scores{padding-block:5px}
+ .lv-coach .lv-caption{padding-block:6px}
+ .lv-coach .lv-play{min-height:46px;padding-block:8px}
+ .lv-coach .lv-special .lv-play{min-height:35px;padding-block:5px}
+ .lv-coach .lv-side>.lv-tools{padding-top:7px}
+}
+@media(max-width:780px) and (orientation:portrait){
+ body:has(.live-root .lv-coach) #top{display:none}
+ main.live-root:has(.lv-coach){padding: max(7px,env(safe-area-inset-top)) 0 10px}
+ .lv-coach .lv-bar,.lv-coach .lv-side,.lv-coach .lv-study,.lv-coach .lv-log{margin-inline:8px;width:auto;align-self:stretch}
+ .lv-coach .lv-screen.panel{border-radius:0;border-inline:0}
+ .lv-coach .lv-field{aspect-ratio:1.45;max-height:max(165px,calc(100dvh - 545px))}
+ .lv-coach .lv-caption{padding-block:6px}
+ .lv-coach .lv-left:not(:has(.lv-interactive)){display:contents}
+ .lv-coach .lv-screen{order:-1}
+ .lv-coach .lv-study{order:1;margin-top:0}
 }
 
 /* Watch uses the available height for the game. Keep the play sheet beside
