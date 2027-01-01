@@ -98,6 +98,13 @@
 .rp-title { justify-content:space-between; flex-wrap:wrap; }
 .rp-title h2 { font:700 19px/1.3 var(--body); margin:0; }
 .rp-title select { width:auto; font-size:15px; }
+.rp-career-filters { display:grid; gap:6px; margin-left:auto; max-width:100%; }
+.rp-title:has(.rp-career-filters) { align-items:flex-start; }
+.rp-title .rp-career-filters select { width:100%; }
+@media(max-width:420px) {
+ .rp-title:has(.rp-career-filters) { gap:6px; }
+ .rp-title .rp-career-filters { width:100%; }
+}
 .rp-facts { display:grid; gap:0; margin:0; }
 .rp-biography { display:grid; gap:6px; padding:10px 12px; border-left:3px solid var(--rp-teal); background:var(--rp-dark); line-height:1.4; overflow-wrap:anywhere; }
 .rp-biography small { font:12px/1.4 var(--mono); letter-spacing:.04em; color:var(--rp-teal); text-transform:uppercase; }
