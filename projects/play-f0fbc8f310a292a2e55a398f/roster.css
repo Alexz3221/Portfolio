@@ -720,3 +720,10 @@ button.rp-banner:hover{border-color:var(--mint);background:#223756}
  .rp-banner svg{width:17px}
  .rp-profile-nav .rp-tabs button{padding-inline:2px}
 }
+
+.rp-route-summary{display:grid;gap:9px;padding:12px;background:var(--rp-dark);border:1px solid var(--rp-border);border-radius:5px}
+.rp-route-summary>div{display:flex;justify-content:space-between;align-items:center;gap:6px 14px;flex-wrap:wrap}
+.rp-route-summary span{color:var(--rp-sub);font-size:14px}
+.rp-route-summary b{margin-left:4px;font:15px var(--mono)}
+.rp-route-summary>div:nth-child(2){flex-wrap:nowrap;height:9px;overflow:hidden;border-radius:2px;gap:0}
+.rp-route-summary i{height:100%}
