@@ -386,6 +386,9 @@ main.live-root.lv-immersive:has(.lv-wide){
 .lv-pairs button,.lv-pairs .btn{min-height:31px;text-align:left;justify-content:start;padding:4px 7px;border:1px solid var(--line);border-radius:4px;background:#14233b;box-shadow:none;color:var(--text);font:600 14px var(--body);white-space:normal;overflow-wrap:anywhere}
 .lv-pairs button:hover{border-color:var(--mint)}
 .fr-filter.panel{padding:clamp(12px,2vw,22px)}
+.fr-defense{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin-top:14px;padding:10px 14px;background:var(--bg);color:var(--muted);border:1px solid var(--line);border-radius:6px}
+.fr-defense b{color:var(--text);margin-right:10px}
+.fr-defense [aria-pressed=true]{color:var(--mint);border-color:currentColor}
 .fr-duels{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 .fr-duels summary{cursor:pointer;color:var(--gold);font-weight:700}
 .fr-duels .table-wrap{max-height:270px;overflow:auto;margin-bottom:10px}
