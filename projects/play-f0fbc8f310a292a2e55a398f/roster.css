@@ -177,8 +177,25 @@
 .rp-dialog .rp-cross { display:grid; gap:8px; min-width:0; margin:0; padding:12px; border:1px solid var(--rp-border); border-radius:6px; background:var(--rp-dark); }
 .rp-cross legend { padding:0 6px; font-weight:700; color:var(--rp-teal); }
 .rp-cross strong { color:var(--rp-gold); }
-.rp-snap-split { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; font-variant-numeric:tabular-nums; color:var(--rp-sub); background:var(--rp-dark); border-left:3px solid var(--rp-teal); padding:9px 12px; }
-.rp-snap-split b { margin-left:4px; color:var(--rp-teal); }
+.rp-summary.rp-production { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px 6px; }
+.rp-production .rp-metric { overflow-wrap:anywhere; align-content:end; }
+.rp-snap-split { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 16px; font-variant-numeric:tabular-nums; font-size:14px; color:var(--rp-sub); background:var(--rp-dark); padding:8px 10px; }
+.rp-snap-split b { margin-left:3px; color:var(--text); }
+.rp-snap-split span { white-space:nowrap; }
+.rp-snap-split .rp-game-counts { margin-left:auto; }
+.rp-game-counts b:first-child { margin-right:10px; }
+.rp-scroll[aria-label="Statistics table"] tr>:nth-last-child(-n+2) { color:var(--rp-sub); }
+@media(max-width:560px) {
+ .rp-scroll[aria-label="Statistics table"] table { font-size:12px; }
+ .rp-scroll[aria-label="Statistics table"] table :is(th,td) { padding:10px 4px; }
+ .rp-scroll[aria-label="Statistics table"] .rp-link { font-size:13px; }
+ .rp-scroll[aria-label="Statistics table"] table :is(th,td):first-child { padding-left:0; }
+ .rp-scroll[aria-label="Statistics table"] table :is(th,td):nth-child(2) { padding-inline:2px; }
+ .rp-snap-split { gap:5px 12px; font-size:13px; }
+}
+@media(max-width:370px) {
+ .rp-summary.rp-production { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
 .rp-reps h3 { margin:16px 0 5px; font:600 16px var(--body); color:var(--rp-teal); }
 .rp-reps small { display:block; color:var(--rp-sub); line-height:1.45; margin:6px 0; }
 .rp-reps .rp-facts div { flex-wrap:wrap; gap:3px 10px; }
@@ -621,6 +638,7 @@
 .rp-trend-years small{border-top:1px solid var(--line);padding:6px 0;color:var(--muted);font-size:12px;width:100%}
 .rp-trend-years [aria-pressed=true] i,.rp-trend-years button:hover i{background:var(--gold);box-shadow:inset 0 4px 0 #ffe2ac}
 .rp-trend-years [aria-pressed=true] small{color:var(--gold)}
+.rp-trend-years i.rp-loss{background:#d47676;box-shadow:inset 0 4px 0 #ffb9ae}
 .rp-deck .rp-overall .rp-stars svg{width:12px;height:12px}
 @media(max-width:355px){
  .rp-view[data-rp=roster]>.rp-tools select{padding:4px;background-position:right 2px center;background-size:8px auto}
